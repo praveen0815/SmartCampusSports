@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Shield Base -->
+  <path d="M32 4L8 14V30C8 44.359 18.359 56.641 32 60C45.641 56.641 56 44.359 56 30V14L32 4Z" fill="url(#shieldGradient)" stroke="url(#strokeGradient)" stroke-width="2"/>
+  
+  <!-- Inner Shield Highlight -->
+  <path d="M32 8L12 16.5V30C12 42.15 20.85 52.5 32 55.5C43.15 52.5 52 42.15 52 30V16.5L32 8Z" fill="url(#innerGradient)" opacity="0.3"/>
+  
+  <!-- Trophy Silhouette -->
+  <g transform="translate(20, 18)">
+    <!-- Trophy Cup -->
+    <path d="M12 0H0V4C0 8.418 3.582 12 8 12H16C20.418 12 24 8.418 24 4V0H12Z" fill="white" opacity="0.9"/>
+    <!-- Trophy Handles -->
+    <path d="M-2 2C-4 2 -5 4 -5 6C-5 8 -4 10 -2 10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M26 2C28 2 29 4 29 6C29 8 28 10 26 10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Trophy Stem -->
+    <rect x="9" y="12" width="6" height="6" fill="white" opacity="0.85"/>
+    <!-- Trophy Base -->
+    <path d="M6 18H18L20 22H4L6 18Z" fill="white" opacity="0.9"/>
+  </g>
+  
+  <!-- Star Accent -->
+  <path d="M32 14L33.5 17.5L37 18L34.5 20.5L35 24L32 22.5L29 24L29.5 20.5L27 18L30.5 17.5L32 14Z" fill="white" opacity="0.95"/>
+  
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="shieldGradient" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="strokeGradient" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="innerGradient" x1="12" y1="8" x2="52" y2="55.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+  </defs>
+</svg>
